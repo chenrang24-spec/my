@@ -1,0 +1,4 @@
+Pillow>=10.0.0
+pytesseract>=0.3.10
+pypdf>=4.0.0
+pypdfium2>=4.20.0
